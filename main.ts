@@ -2,7 +2,7 @@
 
 //% color="#76dbb1" weight=10 icon="\uf2ce"
 //% groups='["ModulePlus", "INA226 Power Monitor", "Water Temperature Sensor", "Resistor Water Temperature Sensor", "Turbidity Sensor", "pH Plus", "GPS", "Clock Module", "FingerPrint", "PH", "Decibel Sensor", "MP3"]'
-namespace ModulePlusHK {
+namespace ModulePlus {
     export enum PlaylistMode {
         //% block="Loop"
         Loop,
