@@ -1,6 +1,6 @@
 {
-    "name": "ModulePlusHK",
-    "version": "v0.0.27",
+    "name": "ModulePlus",
+    "version": "v0.0.30",
     "description": "ModulePlusHK extension",
     "license": "MIT",
     "dependencies": {
